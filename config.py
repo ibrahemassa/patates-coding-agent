@@ -1,5 +1,6 @@
 MAX_SIZE = 10000
 MAX_TIME_SEC = 30
+MAX_ITERATIONS = 50
 
 SYSTEM_PROMPT = """
 You are a helpful AI coding agent.

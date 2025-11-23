@@ -29,7 +29,7 @@ def get_file_content(working_directory, file_path):
 
 schema_get_file_content = types.FunctionDeclaration(
     name="get_file_content",
-    description="Lists the given file path file content , constrained to the working directory, with maximum read of 10000 characters.",
+    description="Lists the given file's content , constrained to the working directory, with maximum read of 10000 characters.",
     parameters=types.Schema(
         type=types.Type.OBJECT,
         properties={

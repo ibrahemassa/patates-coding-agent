@@ -26,7 +26,7 @@ def run_python_file(working_directory, file_path, args=[]):
         err = output.stderr
         code = output.returncode
 
-        return f"STDOUT: {out}, STDERR: {err}, {'Process exited with code ' + str(code) if code != 0 else ''}" if out else "No output produced."
+        return f"STDOUT: {out}, STDERR: {err}, {'Process exited with code ' + str(code) if code != 0 else ''}" if out or err else "No output produced."
 
     except Exception as e:
         return f"Error: executing Python file: {e}"
